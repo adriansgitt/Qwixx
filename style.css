@@ -293,6 +293,17 @@ dialog li { margin-bottom: 8px; }
 
 .hint { display: none; margin: 0; font-size: 14px; color: #555; }
 
+.credits {
+  max-width: 720px;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #555;
+  text-align: center;
+}
+.credits p { margin: 0; }
+.credits a { color: #2e4589; }
+
 @media (orientation: portrait) and (max-width: 600px) {
   body { padding: 6px; }
   .card { border-radius: 8px; }
