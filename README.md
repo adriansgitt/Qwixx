@@ -2,7 +2,7 @@
 
 Digitaler Qwixx-Wertungszettel zum Abhaken im Browser (Handy, Tablet, PC).
 
-**Online:** https://adriansgitt.github.io/Qwixx/
+**Online:** https://adriansgitt.github.io/QwixxScorecard/
 
 ## Funktionen
 
@@ -21,4 +21,4 @@ Digitaler Qwixx-Wertungszettel zum Abhaken im Browser (Handy, Tablet, PC).
 2. Im Repo: **Settings → Pages → Build and deployment**
    - Source: **Deploy from a branch**
    - Branch: **main**, Ordner **/ (root)** → **Save**
-3. Nach 1–2 Minuten ist die Seite unter https://adriansgitt.github.io/Qwixx/ erreichbar.
+3. Nach 1–2 Minuten ist die Seite unter https://adriansgitt.github.io/QwixxScorecard/ erreichbar.
