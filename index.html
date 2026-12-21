@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2e4589">
+  <title>Qwixx Scorecard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="banner" class="banner" hidden></div>
+
+  <main class="card" id="card">
+    <section class="rows" id="rows" aria-label="Farbreihen"></section>
+
+    <section class="bottom">
+      <div class="scale" aria-label="Punktetabelle">
+        <div class="labels"><span>Kreuze</span><span>Punkte</span></div>
+        <div class="cols" id="scale"></div>
+      </div>
+      <div class="penalties">
+        <div class="pen-label">Fehlwürfe je −5</div>
+        <div class="pen-boxes" id="penalties"></div>
+      </div>
+    </section>
+
+    <section class="result" aria-label="Ergebnis">
+      <span class="result-label">Ergebnis</span>
+      <output class="box red" id="score-red">0</output>
+      <span class="op">+</span>
+      <output class="box yellow" id="score-yellow">0</output>
+      <span class="op">+</span>
+      <output class="box green" id="score-green">0</output>
+      <span class="op">+</span>
+      <output class="box blue" id="score-blue">0</output>
+      <span class="op">−</span>
+      <output class="box grey" id="score-penalty">0</output>
+      <span class="op">=</span>
+      <output class="box total" id="score-total">0</output>
+    </section>
+  </main>
+
+  <nav class="toolbar">
+    <button type="button" id="btn-undo">↶ Rückgängig</button>
+    <button type="button" id="btn-rules">Regeln</button>
+    <button type="button" id="btn-new">Neues Spiel</button>
+  </nav>
+  <p class="hint">Tipp: Handy quer halten für größere Felder.</p>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="rules">
+    <h2>Regeln</h2>
+    <ul>
+      <li>In jeder Reihe wird <b>von links nach rechts</b> angekreuzt. Übersprungene Zahlen können später nicht mehr angekreuzt werden.</li>
+      <li>Die <b>letzte Zahl</b> einer Reihe (Rot/Gelb: 12, Grün/Blau: 2) darf erst angekreuzt werden, wenn in der Reihe schon <b>mindestens 5 Kreuze</b> sind. Damit ist die Reihe geschlossen, und das Schloss zählt als zusätzliches Kreuz.</li>
+      <li>Schließt ein <b>Mitspieler</b> eine Reihe, tippe auf das Schloss dieser Reihe. Du kannst darin dann nichts mehr ankreuzen.</li>
+      <li>Jeder <b>Fehlwurf</b> kostet 5 Punkte.</li>
+      <li>Das Spiel endet, sobald <b>zwei Reihen geschlossen</b> sind oder ein Spieler <b>4 Fehlwürfe</b> hat.</li>
+      <li>Punkte pro Reihe: 1 Kreuz = 1, 2 = 3, 3 = 6 … 12 = 78 (siehe Tabelle).</li>
+      <li>Vertippt? <b>Rückgängig</b> nimmt den letzten Schritt zurück.</li>
+    </ul>
+    <form method="dialog"><button>Schließen</button></form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
